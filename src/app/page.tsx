@@ -153,6 +153,9 @@ export default function Home() {
                 <motion.button
                   whileHover={{ y: -2, scale: 1.02 }}
                   whileTap={{ scale: 0.97 }}
+                  onClick={() => {
+                    window.open("https://github.com/emmanuelAlexis/next_front_startup_with_dark_mode", "_blank", "noopener,noreferrer");
+                  }}
                   className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2 text-xs sm:text-sm font-semibold text-primary-foreground shadow-md shadow-primary/30 transition-colors hover:bg-primary/90"
                 >
                   {isEn
